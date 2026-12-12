@@ -41,8 +41,9 @@ macOS/Linux에서는 `.\.venv\Scripts\python.exe` 대신 `.venv/bin/python`을 �
 
 ## 3. Quick start
 
-`play.bat`과 `play.sh`는 마우스 입력(`--input mouse`)을 켜고 게임을 시작합니다.
-뒤에 붙인 옵션은 그대로 전달됩니다. 예: `sh play.sh --max-frames 60`
+`play.bat`과 `play.sh`는 웹캠 손 입력으로 게임을 시작합니다.
+마우스로 하려면 `play.bat --input mouse` 또는 `sh play.sh --input mouse`를 실행합니다.
+뒤에 붙인 옵션은 그대로 전달됩니다. 예: `sh play.sh --input mouse --max-frames 60`
 
 직접 실행할 때는 다음 명령을 사용합니다.
 
@@ -59,6 +60,10 @@ RESTART도 같은 방식입니다. 창을 닫으면 종료됩니다.
 - `--help`: 실행 옵션을 표시합니다.
 
 손이 잡히지 않으면 손 전체가 화면 안에 있는지, 조명이 충분한지 확인하세요.
+
+최고 점수는 실행한 폴더가 아니라 사용자 데이터 폴더의 `finger-slash-game/highscore.json`에 저장됩니다.
+Windows는 `%LOCALAPPDATA%`, macOS는 `~/Library/Application Support`, Linux는 `~/.local/share` 아래입니다.
+다른 폴더를 쓰려면 환경 변수 `FINGER_SLASH_DATA_DIR`을 지정하세요.
 
 ## 4. Dependencies
 
@@ -98,7 +103,7 @@ TODO: 이미지 처리 패키지의 TestPyPI 연동과 배포 확인 후 설치 
 
 | 이름 | GitHub |
 | --- | --- |
-| 양희 | asimov-hy |
+| 양희 | Cat0412 |
 | 김민찬 | QuivyGM |
 | 하나근 | nageun-ha |
 | 유재준 | yj2trigger |
